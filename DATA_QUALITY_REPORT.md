@@ -1,19 +1,19 @@
 # CSE Dataset - Data Quality Report
 
-Generated: 2026-12-02T16:10:46Z
+Generated: 2026-12-03T20:35:20Z
 
 ## Summary
 
 | Metric | Value |
 |---|---|
-| Total rows | 1,279,135 |
+| Total rows | 1,279,425 |
 | Symbols | 307 |
-| Date range | 2010-01-01 to 2026-12-02 |
+| Date range | 2010-01-01 to 2026-12-03 |
 | Columns | 46 |
 | Duplicate `(symbol, date)` rows | 0 |
 | OHLC-invalid rows | 0 (0.00%) |
-| Source OHLC-invalid rows | 41,735 |
-| OHLC-repaired rows | 41,735 |
+| Source OHLC-invalid rows | 41,748 |
+| OHLC-repaired rows | 41,748 |
 | `volume_zscore` null rate | 0.00% |
 | Adjusted-close rows | 0 |
 | Adjusted-close symbols | 0 |
@@ -26,7 +26,7 @@ Generated: 2026-12-02T16:10:46Z
 | Rows with symbol sentiment | 0 |
 | Symbols with sentiment | 0 |
 | Rows with macro data (sp500 non-null) | 1,224,398 |
-| Rows with market sentiment | 176,029 |
+| Rows with market sentiment | 175,739 |
 | Max-date staleness | 0 days |
 
 ## Validation Gates
@@ -37,27 +37,27 @@ Generated: 2026-12-02T16:10:46Z
 
 | Column | Null Count | Null % |
 |---|---|---|
-| `policy_rate` | 1,279,135 | 100.0% |
-| `vader_score_mean` | 1,279,135 | 100.0% |
-| `vader_score_max` | 1,279,135 | 100.0% |
-| `vader_label` | 1,279,135 | 100.0% |
-| `finbert_label` | 1,279,135 | 100.0% |
-| `tbill_6m` | 1,279,135 | 100.0% |
-| `tbill_3m` | 1,279,135 | 100.0% |
-| `tbill_12m` | 1,279,135 | 100.0% |
-| `market_vader_mean` | 1,103,106 | 86.24% |
-| `market_news_count` | 1,103,106 | 86.24% |
-| `gdp_growth_pct` | 54,737 | 4.28% |
-| `sp500` | 54,737 | 4.28% |
-| `usd_lkr` | 54,737 | 4.28% |
-| `nikkei225` | 54,737 | 4.28% |
-| `inflation_pct` | 54,737 | 4.28% |
-| `hangseng` | 54,737 | 4.28% |
-| `close_to_ma200` | 29,347 | 2.29% |
-| `close_to_ma50` | 7,154 | 0.56% |
-| `return_20d` | 5,970 | 0.47% |
-| `volatility_20d` | 3,010 | 0.24% |
-| `return_5d` | 1,521 | 0.12% |
+| `policy_rate` | 1,279,425 | 100.0% |
+| `vader_score_mean` | 1,279,425 | 100.0% |
+| `vader_score_max` | 1,279,425 | 100.0% |
+| `vader_label` | 1,279,425 | 100.0% |
+| `finbert_label` | 1,279,425 | 100.0% |
+| `tbill_6m` | 1,279,425 | 100.0% |
+| `tbill_3m` | 1,279,425 | 100.0% |
+| `tbill_12m` | 1,279,425 | 100.0% |
+| `market_vader_mean` | 1,103,686 | 86.26% |
+| `market_news_count` | 1,103,686 | 86.26% |
+| `gdp_growth_pct` | 55,027 | 4.3% |
+| `sp500` | 55,027 | 4.3% |
+| `usd_lkr` | 55,027 | 4.3% |
+| `nikkei225` | 55,027 | 4.3% |
+| `inflation_pct` | 55,027 | 4.3% |
+| `hangseng` | 55,027 | 4.3% |
+| `close_to_ma200` | 29,352 | 2.29% |
+| `close_to_ma50` | 7,158 | 0.56% |
+| `return_20d` | 5,974 | 0.47% |
+| `volatility_20d` | 3,014 | 0.24% |
+| `return_5d` | 1,525 | 0.12% |
 | `pct_change_1d` | 464 | 0.04% |
 | `return_1d` | 464 | 0.04% |
 
@@ -66,21 +66,21 @@ Generated: 2026-12-02T16:10:46Z
 | Symbol | First Date | Last Date | Trading Days |
 |---|---|---|---|
 | AAF.R0000 | 2026-08-14 | 2026-08-21 | 6 |
-| CARE.R0000 | 2026-12-02 | 2026-12-02 | 1 |
-| CHL.N0000 | 2026-03-02 | 2026-12-02 | 198 |
-| CHL.X0000 | 2026-03-02 | 2026-12-02 | 192 |
-| CINS.N0000 | 2026-03-02 | 2026-12-02 | 161 |
+| CARE.R0000 | 2026-12-02 | 2026-12-03 | 2 |
+| CHL.N0000 | 2026-03-02 | 2026-12-03 | 199 |
+| CHL.X0000 | 2026-03-02 | 2026-12-03 | 193 |
+| CINS.N0000 | 2026-03-02 | 2026-12-03 | 162 |
 | CPRT.R0000 | 2026-10-19 | 2026-10-26 | 6 |
-| CRL.R0000 | 2026-11-30 | 2026-12-02 | 3 |
+| CRL.R0000 | 2026-11-30 | 2026-12-03 | 4 |
 | HNBF.R0000 | 2026-06-10 | 2026-06-18 | 7 |
 | HNBF.R0001 | 2026-06-10 | 2026-06-18 | 7 |
-| JXG.N0000 | 2026-03-02 | 2026-12-02 | 198 |
+| JXG.N0000 | 2026-03-02 | 2026-12-03 | 199 |
 | MBSL.R0001 | 2026-07-21 | 2026-07-29 | 7 |
-| NAMU.N0000 | 2026-03-02 | 2026-12-02 | 196 |
-| NTB.R0000 | 2026-12-02 | 2026-12-02 | 1 |
-| NTB.R0001 | 2026-12-02 | 2026-12-02 | 1 |
+| NAMU.N0000 | 2026-03-02 | 2026-12-03 | 197 |
+| NTB.R0000 | 2026-12-02 | 2026-12-03 | 2 |
+| NTB.R0001 | 2026-12-02 | 2026-12-03 | 2 |
 | SFIN.R0000 | 2026-10-30 | 2026-11-06 | 6 |
-| SING.N0000 | 2026-07-23 | 2026-12-02 | 92 |
+| SING.N0000 | 2026-07-23 | 2026-12-03 | 93 |
 | TAJ.R0000 | 2026-11-16 | 2026-11-20 | 5 |
 
 ## Known Limitations
