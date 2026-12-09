@@ -1,19 +1,19 @@
 # CSE Dataset - Data Quality Report
 
-Generated: 2026-12-08T06:48:14Z
+Generated: 2026-12-09T04:44:38Z
 
 ## Summary
 
 | Metric | Value |
 |---|---|
-| Total rows | 1,280,229 |
+| Total rows | 1,280,424 |
 | Symbols | 308 |
-| Date range | 2010-01-01 to 2026-12-08 |
+| Date range | 2010-01-01 to 2026-12-09 |
 | Columns | 46 |
 | Duplicate `(symbol, date)` rows | 0 |
 | OHLC-invalid rows | 0 (0.00%) |
-| Source OHLC-invalid rows | 42,284 |
-| OHLC-repaired rows | 42,284 |
+| Source OHLC-invalid rows | 42,479 |
+| OHLC-repaired rows | 42,479 |
 | `volume_zscore` null rate | 0.00% |
 | Adjusted-close rows | 0 |
 | Adjusted-close symbols | 0 |
@@ -37,38 +37,38 @@ Generated: 2026-12-08T06:48:14Z
 
 | Column | Null Count | Null % |
 |---|---|---|
-| `policy_rate` | 1,280,229 | 100.0% |
-| `vader_score_mean` | 1,280,229 | 100.0% |
-| `vader_score_max` | 1,280,229 | 100.0% |
-| `vader_label` | 1,280,229 | 100.0% |
-| `finbert_label` | 1,280,229 | 100.0% |
-| `tbill_6m` | 1,280,229 | 100.0% |
-| `tbill_3m` | 1,280,229 | 100.0% |
-| `tbill_12m` | 1,280,229 | 100.0% |
-| `market_vader_mean` | 1,103,686 | 86.21% |
-| `market_news_count` | 1,103,686 | 86.21% |
-| `gdp_growth_pct` | 55,831 | 4.36% |
-| `sp500` | 55,831 | 4.36% |
-| `usd_lkr` | 55,831 | 4.36% |
-| `nikkei225` | 55,831 | 4.36% |
-| `inflation_pct` | 55,831 | 4.36% |
-| `hangseng` | 55,831 | 4.36% |
-| `close_to_ma200` | 29,369 | 2.29% |
-| `close_to_ma50` | 7,172 | 0.56% |
-| `return_20d` | 5,988 | 0.47% |
-| `volatility_20d` | 3,028 | 0.24% |
-| `return_5d` | 1,537 | 0.12% |
-| `pct_change_1d` | 722 | 0.06% |
-| `return_1d` | 722 | 0.06% |
+| `policy_rate` | 1,280,424 | 100.0% |
+| `vader_score_mean` | 1,280,424 | 100.0% |
+| `vader_score_max` | 1,280,424 | 100.0% |
+| `vader_label` | 1,280,424 | 100.0% |
+| `finbert_label` | 1,280,424 | 100.0% |
+| `tbill_6m` | 1,280,424 | 100.0% |
+| `tbill_3m` | 1,280,424 | 100.0% |
+| `tbill_12m` | 1,280,424 | 100.0% |
+| `market_vader_mean` | 1,103,881 | 86.21% |
+| `market_news_count` | 1,103,881 | 86.21% |
+| `gdp_growth_pct` | 56,026 | 4.38% |
+| `sp500` | 56,026 | 4.38% |
+| `usd_lkr` | 56,026 | 4.38% |
+| `nikkei225` | 56,026 | 4.38% |
+| `inflation_pct` | 56,026 | 4.38% |
+| `hangseng` | 56,026 | 4.38% |
+| `close_to_ma200` | 29,374 | 2.29% |
+| `close_to_ma50` | 7,176 | 0.56% |
+| `return_20d` | 5,992 | 0.47% |
+| `volatility_20d` | 3,032 | 0.24% |
+| `return_5d` | 1,538 | 0.12% |
+| `pct_change_1d` | 902 | 0.07% |
+| `return_1d` | 902 | 0.07% |
 
 ## Symbols with Thin Coverage (< 250 trading days)
 
 | Symbol | First Date | Last Date | Trading Days |
 |---|---|---|---|
 | AAF.R0000 | 2026-08-14 | 2026-08-21 | 6 |
-| CARE.R0000 | 2026-12-02 | 2026-12-08 | 5 |
-| CHL.N0000 | 2026-03-02 | 2026-12-08 | 202 |
-| CHL.X0000 | 2026-03-02 | 2026-12-04 | 194 |
+| CARE.R0000 | 2026-12-02 | 2026-12-09 | 6 |
+| CHL.N0000 | 2026-03-02 | 2026-12-09 | 203 |
+| CHL.X0000 | 2026-03-02 | 2026-12-09 | 195 |
 | CINS.N0000 | 2026-03-02 | 2026-12-03 | 162 |
 | CPRT.R0000 | 2026-10-19 | 2026-10-26 | 6 |
 | CRL.R0000 | 2026-11-30 | 2026-12-08 | 7 |
@@ -76,13 +76,13 @@ Generated: 2026-12-08T06:48:14Z
 | HNBF.R0001 | 2026-06-10 | 2026-06-18 | 7 |
 | JXG.N0000 | 2026-03-02 | 2026-12-08 | 202 |
 | MBSL.R0001 | 2026-07-21 | 2026-07-29 | 7 |
-| NAMU.N0000 | 2026-03-02 | 2026-12-08 | 200 |
-| NTB.R0000 | 2026-12-02 | 2026-12-08 | 5 |
-| NTB.R0001 | 2026-12-02 | 2026-12-08 | 5 |
+| NAMU.N0000 | 2026-03-02 | 2026-12-09 | 201 |
+| NTB.R0000 | 2026-12-02 | 2026-12-09 | 6 |
+| NTB.R0001 | 2026-12-02 | 2026-12-09 | 6 |
 | SFIN.R0000 | 2026-10-30 | 2026-11-06 | 6 |
-| SING.N0000 | 2026-07-23 | 2026-12-08 | 96 |
+| SING.N0000 | 2026-07-23 | 2026-12-09 | 97 |
 | TAJ.R0000 | 2026-11-16 | 2026-11-20 | 5 |
-| WAPO.R0000 | 2026-12-07 | 2026-12-08 | 2 |
+| WAPO.R0000 | 2026-12-07 | 2026-12-09 | 3 |
 
 ## Known Limitations
 
