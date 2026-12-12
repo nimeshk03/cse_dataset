@@ -1,6 +1,6 @@
 # CSE Dataset - Data Quality Report
 
-Generated: 2026-12-11T10:10:26Z
+Generated: 2026-12-12T10:40:21Z
 
 ## Summary
 
@@ -27,7 +27,7 @@ Generated: 2026-12-11T10:10:26Z
 | Symbols with sentiment | 0 |
 | Rows with macro data (sp500 non-null) | 1,224,398 |
 | Rows with market sentiment | 176,428 |
-| Max-date staleness | 0 days |
+| Max-date staleness | 1 days |
 
 ## Validation Gates
 
