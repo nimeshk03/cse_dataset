@@ -1,6 +1,6 @@
 # CSE Dataset - Data Quality Report
 
-Generated: 2026-12-17T01:32:41Z
+Generated: 2026-12-17T23:36:04Z
 
 ## Summary
 
@@ -26,7 +26,7 @@ Generated: 2026-12-17T01:32:41Z
 | Rows with symbol sentiment | 0 |
 | Symbols with sentiment | 0 |
 | Rows with macro data (sp500 non-null) | 1,224,398 |
-| Rows with market sentiment | 176,401 |
+| Rows with market sentiment | 176,104 |
 | Max-date staleness | 0 days |
 
 ## Validation Gates
@@ -45,8 +45,8 @@ Generated: 2026-12-17T01:32:41Z
 | `tbill_6m` | 1,282,110 | 100.0% |
 | `tbill_3m` | 1,282,110 | 100.0% |
 | `tbill_12m` | 1,282,110 | 100.0% |
-| `market_vader_mean` | 1,105,709 | 86.24% |
-| `market_news_count` | 1,105,709 | 86.24% |
+| `market_vader_mean` | 1,106,006 | 86.26% |
+| `market_news_count` | 1,106,006 | 86.26% |
 | `gdp_growth_pct` | 57,712 | 4.5% |
 | `sp500` | 57,712 | 4.5% |
 | `usd_lkr` | 57,712 | 4.5% |
