@@ -1,19 +1,19 @@
 # CSE Dataset - Data Quality Report
 
-Generated: 2026-12-17T23:36:04Z
+Generated: 2026-12-18T23:33:24Z
 
 ## Summary
 
 | Metric | Value |
 |---|---|
-| Total rows | 1,282,110 |
-| Symbols | 308 |
-| Date range | 2010-01-01 to 2026-12-17 |
+| Total rows | 1,282,391 |
+| Symbols | 311 |
+| Date range | 2010-01-01 to 2026-12-18 |
 | Columns | 46 |
 | Duplicate `(symbol, date)` rows | 0 |
 | OHLC-invalid rows | 0 (0.00%) |
-| Source OHLC-invalid rows | 42,863 |
-| OHLC-repaired rows | 42,863 |
+| Source OHLC-invalid rows | 42,878 |
+| OHLC-repaired rows | 42,878 |
 | `volume_zscore` null rate | 0.00% |
 | Adjusted-close rows | 0 |
 | Adjusted-close symbols | 0 |
@@ -26,7 +26,7 @@ Generated: 2026-12-17T23:36:04Z
 | Rows with symbol sentiment | 0 |
 | Symbols with sentiment | 0 |
 | Rows with macro data (sp500 non-null) | 1,224,398 |
-| Rows with market sentiment | 176,104 |
+| Rows with market sentiment | 176,385 |
 | Max-date staleness | 0 days |
 
 ## Validation Gates
@@ -37,51 +37,54 @@ Generated: 2026-12-17T23:36:04Z
 
 | Column | Null Count | Null % |
 |---|---|---|
-| `policy_rate` | 1,282,110 | 100.0% |
-| `vader_score_mean` | 1,282,110 | 100.0% |
-| `vader_score_max` | 1,282,110 | 100.0% |
-| `vader_label` | 1,282,110 | 100.0% |
-| `finbert_label` | 1,282,110 | 100.0% |
-| `tbill_6m` | 1,282,110 | 100.0% |
-| `tbill_3m` | 1,282,110 | 100.0% |
-| `tbill_12m` | 1,282,110 | 100.0% |
-| `market_vader_mean` | 1,106,006 | 86.26% |
-| `market_news_count` | 1,106,006 | 86.26% |
-| `gdp_growth_pct` | 57,712 | 4.5% |
-| `sp500` | 57,712 | 4.5% |
-| `usd_lkr` | 57,712 | 4.5% |
-| `nikkei225` | 57,712 | 4.5% |
-| `inflation_pct` | 57,712 | 4.5% |
-| `hangseng` | 57,712 | 4.5% |
-| `close_to_ma200` | 29,378 | 2.29% |
-| `close_to_ma50` | 7,178 | 0.56% |
-| `return_20d` | 5,994 | 0.47% |
-| `volatility_20d` | 3,034 | 0.24% |
-| `return_5d` | 1,540 | 0.12% |
-| `pct_change_1d` | 1,163 | 0.09% |
-| `return_1d` | 1,163 | 0.09% |
+| `policy_rate` | 1,282,391 | 100.0% |
+| `vader_score_mean` | 1,282,391 | 100.0% |
+| `vader_score_max` | 1,282,391 | 100.0% |
+| `vader_label` | 1,282,391 | 100.0% |
+| `finbert_label` | 1,282,391 | 100.0% |
+| `tbill_6m` | 1,282,391 | 100.0% |
+| `tbill_3m` | 1,282,391 | 100.0% |
+| `tbill_12m` | 1,282,391 | 100.0% |
+| `market_vader_mean` | 1,106,006 | 86.25% |
+| `market_news_count` | 1,106,006 | 86.25% |
+| `gdp_growth_pct` | 57,993 | 4.52% |
+| `sp500` | 57,993 | 4.52% |
+| `usd_lkr` | 57,993 | 4.52% |
+| `nikkei225` | 57,993 | 4.52% |
+| `inflation_pct` | 57,993 | 4.52% |
+| `hangseng` | 57,993 | 4.52% |
+| `close_to_ma200` | 29,381 | 2.29% |
+| `close_to_ma50` | 7,181 | 0.56% |
+| `return_20d` | 5,997 | 0.47% |
+| `volatility_20d` | 3,037 | 0.24% |
+| `return_5d` | 1,543 | 0.12% |
+| `pct_change_1d` | 1,166 | 0.09% |
+| `return_1d` | 1,166 | 0.09% |
 
 ## Symbols with Thin Coverage (< 250 trading days)
 
 | Symbol | First Date | Last Date | Trading Days |
 |---|---|---|---|
 | AAF.R0000 | 2026-08-14 | 2026-08-21 | 6 |
+| BERU.R0000 | 2026-12-18 | 2026-12-18 | 1 |
 | CARE.R0000 | 2026-12-02 | 2026-12-09 | 6 |
-| CHL.N0000 | 2026-03-02 | 2026-12-17 | 209 |
-| CHL.X0000 | 2026-03-02 | 2026-12-17 | 201 |
-| CINS.N0000 | 2026-03-02 | 2026-12-17 | 168 |
+| CHL.N0000 | 2026-03-02 | 2026-12-18 | 210 |
+| CHL.X0000 | 2026-03-02 | 2026-12-18 | 202 |
+| CINS.N0000 | 2026-03-02 | 2026-12-18 | 169 |
 | CPRT.R0000 | 2026-10-19 | 2026-10-26 | 6 |
 | CRL.R0000 | 2026-11-30 | 2026-12-08 | 7 |
 | HNBF.R0000 | 2026-06-10 | 2026-06-18 | 7 |
 | HNBF.R0001 | 2026-06-10 | 2026-06-18 | 7 |
-| JXG.N0000 | 2026-03-02 | 2026-12-17 | 208 |
+| JXG.N0000 | 2026-03-02 | 2026-12-18 | 209 |
+| LWL.R0000 | 2026-12-18 | 2026-12-18 | 1 |
 | MBSL.R0001 | 2026-07-21 | 2026-07-29 | 7 |
-| NAMU.N0000 | 2026-03-02 | 2026-12-17 | 207 |
+| NAMU.N0000 | 2026-03-02 | 2026-12-18 | 208 |
 | NTB.R0000 | 2026-12-02 | 2026-12-09 | 6 |
 | NTB.R0001 | 2026-12-02 | 2026-12-09 | 6 |
 | SFIN.R0000 | 2026-10-30 | 2026-11-06 | 6 |
-| SING.N0000 | 2026-07-23 | 2026-12-17 | 103 |
+| SING.N0000 | 2026-07-23 | 2026-12-18 | 104 |
 | TAJ.R0000 | 2026-11-16 | 2026-11-20 | 5 |
+| UBC.R0000 | 2026-12-18 | 2026-12-18 | 1 |
 | WAPO.R0000 | 2026-12-07 | 2026-12-11 | 5 |
 
 ## Known Limitations
